@@ -1,2 +1,2 @@
 # Transportledaren
-Digital samtalsträning för transportledare inom vägtransport
+Digital samtalsträning för transportledare
